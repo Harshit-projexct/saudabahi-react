@@ -1,0 +1,145 @@
+    /* CMDashboard.css */
+
+.cm-layout {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+}
+
+/* Sidebar */
+.cm-sidebar {
+  width: 220px;
+  background-color: #2d2d44;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+}
+
+.cm-sidebar-logo {
+  display: flex;
+  align-items: center;
+  padding: 0 20px 20px;
+}
+
+.cm-sidebar-logo img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+.cm-sidebar-logo span {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.cm-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.cm-menu li {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  transition: background 0.2s;
+}
+
+.cm-menu li:hover {
+  background-color: #3b3b60;
+}
+
+.cm-menu li svg {
+  margin-right: 10px;
+}
+
+.cm-menu li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.cm-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.cm-header {
+  height: 60px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.cm-header h1 {
+  font-size: 20px;
+  color: #2d2d44;
+}
+
+/* Content */
+.cm-content {
+  padding: 20px;
+  background-color: #f4f4f9;
+  flex: 1;
+}
+
+/* Welcome Card */
+.cm-welcome-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  max-width: 700px;
+  margin-bottom: 20px;
+}
+
+.cm-welcome-card h2 {
+  font-size: 24px;
+  color: #6b46c1;
+  margin-bottom: 10px;
+}
+
+.cm-welcome-card p {
+  margin-bottom: 10px;
+}
+
+.cm-welcome-card ul {
+  list-style: disc inside;
+  padding-left: 0;
+}
+
+.cm-welcome-card li {
+  margin-bottom: 6px;
+}
+
+.cm-welcome-card a {
+  color: #6b46c1;
+  text-decoration: none;
+}
+
+.cm-welcome-card a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cm-sidebar {
+    position: fixed;
+    left: -220px;
+    top: 0;
+    height: 100%;
+    z-index: 1000;
+    transition: left 0.3s;
+  }
+
+  .cm-sidebar.active {
+    left: 0;
+  }
+}

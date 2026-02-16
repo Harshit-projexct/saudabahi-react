@@ -1,0 +1,30 @@
+
+.users-page {
+  padding: 20px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 350px;
+  padding: 10px 12px;
+  margin: 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table th,
+.users-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.users-table th {
+  background-color: #f4f4f4;
+}
